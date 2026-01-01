@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple HTML Website</title>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <h1>My College Website</h1>
+  <p><b>Welcome to our portal</b></p>
+  <hr>
+
+  <!-- LOGIN PAGE -->
+  <h2>Sign In</h2>
+  <p>Enter your credentials to access your account</p>
+
+  <form>
+    <label>Email:</label><br>
+    <input type="email" placeholder="Enter your email"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" placeholder="Enter your password"><br><br>
+
+    <input type="submit" value="SIGN IN">
+  </form>
+
+  <hr>
+
+  <!-- SIDEBAR (MENU) -->
+  <h3>Menu</h3>
+  <ul>
+    <li><a href="#dashboard">Dashboard</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#crud">CRUD Operations</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#logout">Logout</a></li>
+  </ul>
+
+  <hr>
+
+  <!-- DASHBOARD -->
+  <h2 id="dashboard">Dashboard</h2>
+  <p>This dashboard is created using only HTML.</p>
+
+  <!-- ABOUT -->
+  <h2 id="about">About Us</h2>
+  <p>
+    This website is developed as a college project using only HTML.
+    It contains login, dashboard, and basic CRUD structure.
+  </p>
+
+  <!-- SERVICES -->
+  <h2 id="services">Services</h2>
+  <ul>
+    <li>User Management</li>
+    <li>Student Records</li>
+    <li>Course Information</li>
+    <li>Result Management</li>
+  </ul>
+
+  <!-- CRUD OPERATIONS -->
+  <h2 id="crud">CRUD Operations</h2>
+
+  <h3>Add User</h3>
+  <form>
+    <label>Name:</label><br>
+    <input type="text"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email"><br><br>
+
+    <label>Course:</label><br>
+    <select>
+      <option>CSE</option>
+      <option>IT</option>
+      <option>ENTC</option>
+    </select><br><br>
+
+    <input type="submit" value="Add User">
+  </form>
+
+  <h3>User List</h3>
+  <table border="1">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Course</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Harshada</td>
+      <td>harshada@gmail.com</td>
+      <td>CSE</td>
+    </tr>
+  </table>
+
+  <!-- CONTACT -->
+  <h2 id="contact">Contact Us</h2>
+  <form>
+    <label>Name:</label><br>
+    <input type="text"><br><br>
+
+    <label>Message:</label><br>
+    <textarea rows="4" cols="30"></textarea><br><br>
+
+    <input type="submit" value="Send">
+  </form>
+
+  <!-- LOG
